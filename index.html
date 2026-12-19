@@ -17,7 +17,11 @@ video{display:block;width:100%;background:#000;border-radius:10px}
 
 /* 表紙 */
 .hero{background:var(--night);color:#f2f1ec;padding:40px 0 48px}
-.hero .who{font-size:13px;letter-spacing:.08em;color:#a9aea9;margin:0 0 6px}
+.hero .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px}
+.hero .who{font-size:13px;letter-spacing:.08em;color:#a9aea9;margin:0}
+.hero .back{font-size:13px;color:#c9ccc8;text-decoration:none;white-space:nowrap;border-bottom:1px solid #3a3e3c}
+.hero .back:hover{color:#fff}
+footer a{color:var(--accent)}
 .hero h1{font-size:clamp(26px,4.2vw,40px);line-height:1.35;margin:0 0 20px;font-weight:700}
 .reel{max-width:min(100%,calc(58vh * 16 / 9))}
 .reel video{border-radius:12px;aspect-ratio:16/9}
@@ -64,7 +68,7 @@ footer{color:var(--sub);font-size:13px;padding:28px 0 48px}
 
 <header class="hero">
   <div class="wrap">
-    <p class="who">笹岡 裕貴　動画の見本集</p>
+    <div class="top"><p class="who">笹岡 裕貴　動画の見本集</p><a class="back" href="https://yuukip0908-jpg.github.io/portfolio-2026-winter/">← 作ってきたもの</a></div>
     <h1>会社で使う動画を、<br>10本作りました。</h1>
     <div class="reel">
       <video id="reel" src="素材/見本リール.mp4" poster="素材/見本リール.jpg" autoplay muted loop playsinline preload="auto"></video>
@@ -162,7 +166,7 @@ footer{color:var(--sub);font-size:13px;padding:28px 0 48px}
     </ul>
   </div>
 
-  <footer>会社・お店・商品・数字は、すべて見本のための架空のものです。外向けの映像はAIで作ったイメージです。</footer>
+  <footer>会社・お店・商品・数字は、すべて見本のための架空のものです。外向けの映像はAIで作ったイメージです。<br>業務のアプリや仕組みの試作は <a href="https://yuukip0908-jpg.github.io/portfolio-2026-winter/">作ってきたもの 2026冬</a> にあります。</footer>
 </main>
 
 <script>
