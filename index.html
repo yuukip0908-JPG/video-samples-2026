@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>会社で使う動画の見本集　笹岡 裕貴</title>
+<style>
+:root{
+  --paper:#f7f5f0; --card:#ffffff; --ink:#1d1f1e; --sub:#5b605d; --rule:#dcd8cf;
+  --accent:#1f6b52; --accent-soft:#e3efe9; --night:#141615;
+  --font:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+video{display:block;width:100%;background:#000;border-radius:10px}
+
+/* 表紙 */
+.hero{background:var(--night);color:#f2f1ec;padding:40px 0 48px}
+.hero .who{font-size:13px;letter-spacing:.08em;color:#a9aea9;margin:0 0 6px}
+.hero h1{font-size:clamp(26px,4.2vw,40px);line-height:1.35;margin:0 0 20px;font-weight:700}
+.reel{max-width:min(100%,calc(58vh * 16 / 9))}
+.reel video{border-radius:12px;aspect-ratio:16/9}
+.reel.tall{max-width:min(100%,calc(66vh * 9 / 16));margin:0 auto}
+.reel.tall video{aspect-ratio:9/16}
+.tag{margin:10px 0 0;color:#f2f1ec;font-size:15px;font-weight:600}
+.tag::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e0533a;margin-right:8px;vertical-align:middle}
+.marks{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.marks button{font:inherit;font-size:13px;background:transparent;color:#c9ccc8;border:1px solid #3a3e3c;border-radius:999px;padding:4px 12px;cursor:pointer}
+.marks button.on{background:#f2f1ec;color:var(--night);border-color:#f2f1ec}
+.hero .facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin:18px 0 0;padding:0;list-style:none;font-size:14px;color:#c9ccc8}
+.hero .facts b{color:#fff;font-size:20px;margin-right:4px}
+
+/* 棚 */
+section{padding:44px 0 8px}
+section h2{font-size:22px;margin:0 0 4px}
+section .lead{color:var(--sub);margin:0 0 20px;font-size:15px}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.item .use{font-weight:700;margin:10px 0 0;font-size:16px}
+.item .meta{color:var(--sub);font-size:13px;margin:2px 0 0}
+.item video.v{aspect-ratio:9/16}
+.item video.h{aspect-ratio:16/9}
+
+/* 作り分け */
+.trio{display:grid;grid-template-columns:1.6fr .62fr 1.6fr;gap:22px;align-items:start}
+.trio .label{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;margin-top:10px}
+
+.how{margin:44px 0 0;padding:22px 24px;background:var(--card);border:1px solid var(--rule);border-radius:12px}
+.how h2{font-size:18px;margin:0 0 8px}
+.how ul{margin:0;padding-left:1.2em;color:var(--sub);font-size:15px}
+footer{color:var(--sub);font-size:13px;padding:28px 0 48px}
+
+@media (max-width:860px){
+  .g3{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .trio{grid-template-columns:1fr}
+  .trio .item:nth-child(2) video{max-width:240px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="who">笹岡 裕貴　動画の見本集</p>
+    <h1>会社で使う動画を、<br>10本作りました。</h1>
+    <div class="reel">
+      <video id="reel" src="素材/見本リール.mp4" poster="素材/見本リール.jpg" autoplay muted loop playsinline preload="auto"></video>
+    </div>
+    <p class="tag" id="tag">新商品の広告</p>
+    <div class="marks" id="marks"></div>
+    <ul class="facts">
+      <li><b>10</b>本</li>
+      <li><b>7</b>つの使い道</li>
+      <li><b>3</b>日で作った（2026年12月18日〜20日）</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>社内で使う</h2>
+    <p class="lead">研修や手順書のかわりに。声と字幕つきで、見ながら手を動かせる作りにしました。</p>
+    <div class="grid g3">
+      <div class="item">
+        <video class="h" src="素材/研修_経費の申請.mp4" poster="素材/研修_経費の申請.jpg" controls preload="none" playsinline></video>
+        <p class="use">新人研修：経費の申請</p>
+        <p class="meta">48秒・横長</p>
+      </div>
+      <div class="item">
+        <video class="h" src="素材/操作_備品の注文.mp4" poster="素材/操作_備品の注文.jpg" controls preload="none" playsinline></video>
+        <p class="use">画面の使い方：備品の注文</p>
+        <p class="meta">30秒・画面を実際に操作して撮影</p>
+      </div>
+      <div class="item">
+        <video class="h" src="素材/前後_材料の注文.mp4" poster="素材/前後_材料の注文.jpg" controls preload="none" playsinline></video>
+        <p class="use">改善の前と後：材料の注文</p>
+        <p class="meta">22秒・字幕なしの絵だけで</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>1つの台本から、3つの形</h2>
+    <p class="lead">同じ台本から作った3つの形です。会議の画面には横長、スマホには縦長、長く使う研修にはなめらかな動きの版。</p>
+    <div class="trio">
+      <div class="item">
+        <video class="h" src="素材/数字_横.mp4" poster="素材/数字_横.jpg" controls preload="none" playsinline></video>
+        <span class="label">横長</span>
+        <p class="use">数字の報告：捨てたお弁当</p>
+        <p class="meta">32秒・表のデータから動くグラフに</p>
+      </div>
+      <div class="item">
+        <video class="v" src="素材/数字_縦.mp4" poster="素材/数字_縦.jpg" controls preload="none" playsinline></video>
+        <span class="label">縦長</span>
+        <p class="meta">スマホ向け</p>
+      </div>
+      <div class="item">
+        <video class="h" src="素材/数字_なめらか.mp4" poster="素材/数字_なめらか.jpg" controls preload="none" playsinline></video>
+        <span class="label">なめらかな版</span>
+        <p class="meta">同じ声と字幕で、動きだけ変えた版</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>外に向けて使う（SNSの縦の動画）</h2>
+    <p class="lead">商品の広告、求人、集客。撮影はせず、映像はAIで作り、字と音を重ねて組み立てました。</p>
+    <div class="grid g4">
+      <div class="item">
+        <video class="v" src="素材/広告_ゆげ.mp4" poster="素材/広告_ゆげ.jpg" controls preload="none" playsinline></video>
+        <p class="use">新商品の広告</p>
+        <p class="meta">保温ボトル・32秒</p>
+      </div>
+      <div class="item">
+        <video class="v" src="素材/求人_ゆげ工場.mp4" poster="素材/求人_ゆげ工場.jpg" controls preload="none" playsinline></video>
+        <p class="use">求人広告</p>
+        <p class="meta">町工場の製造スタッフ・39秒</p>
+      </div>
+      <div class="item">
+        <video class="v" src="素材/集客_あさぎり苑.mp4" poster="素材/集客_あさぎり苑.jpg" controls preload="none" playsinline></video>
+        <p class="use">入居の募集</p>
+        <p class="meta">老人ホーム・31秒</p>
+      </div>
+      <div class="item">
+        <video class="v" src="素材/集客_見学会.mp4" poster="素材/集客_見学会.jpg" controls preload="none" playsinline></video>
+        <p class="use">見学会の集客</p>
+        <p class="meta">工務店・32秒</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="how">
+    <h2>作り方</h2>
+    <ul>
+      <li>社内向けは、台本の文章を書くと、声・字幕・音楽まで自動で入る仕組みで作っています。直すときは台本を直して作り直します。</li>
+      <li>外向けは、映像を Adobe Firefly で作り、HyperFrames で字と音を重ねています。</li>
+      <li>社内向けの声はこの Mac の中で作る読み上げ（AivisSpeech）で、仕事で使ってよい条件の声を選んでいます。</li>
+    </ul>
+  </div>
+
+  <footer>会社・お店・商品・数字は、すべて見本のための架空のものです。外向けの映像はAIで作ったイメージです。</footer>
+</main>
+
+<script>
+// リールの名札：5.5秒ごとに場面が変わる
+const cues=["新商品の広告","社内研修","見学会の集客","画面の使い方","求人広告","改善の前と後","入居の募集","数字の報告"];
+const SEG=5.5, reel=document.getElementById('reel'), box=reel.parentElement, tag=document.getElementById('tag'), marks=document.getElementById('marks');
+cues.forEach((c,i)=>{const b=document.createElement('button');b.textContent=c;b.onclick=()=>{reel.currentTime=i*SEG+0.05;reel.play()};marks.appendChild(b)});
+// スマホの幅では縦のリールに入れ替える
+const mq=matchMedia('(max-width:600px)');
+function pick(){const tall=mq.matches, src=tall?'素材/見本リール_縦.mp4':'素材/見本リール.mp4';box.classList.toggle('tall',tall);if(!reel.src.endsWith(encodeURI(src))){const t=reel.currentTime||0;reel.poster=tall?'素材/見本リール_縦.jpg':'素材/見本リール.jpg';reel.src=src;reel.addEventListener('loadedmetadata',()=>{reel.currentTime=t;reel.play().catch(()=>{})},{once:true})}}
+pick();mq.addEventListener('change',pick);
+let last=-1;
+reel.addEventListener('timeupdate',()=>{const i=Math.min(cues.length-1,Math.floor(reel.currentTime/SEG));if(i!==last){last=i;tag.textContent=cues[i];[...marks.children].forEach((b,j)=>b.classList.toggle('on',j===i))}});
+// 1本を再生したら、ほかの再生は止める
+document.querySelectorAll('main video').forEach(v=>v.addEventListener('play',()=>{document.querySelectorAll('main video').forEach(o=>{if(o!==v)o.pause()});reel.pause()}));
+</script>
+</body>
+</html>
